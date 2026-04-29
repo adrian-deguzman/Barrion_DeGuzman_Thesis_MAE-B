@@ -1,0 +1,34 @@
+# Python & Environment
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# Jupyter Notebooks & Google Colab
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Data & Medical Imaging (BraTS)
+# Ignore raw, processed, and augmented datasets to save space
+data/
+dataset/
+*.nii
+*.nii.gz
+*.dcm
+
+# Model Weights & Checkpoints
+*.pth
+*.pt
+*.ckpt
+models/checkpoints/
+runs/
+tb_logs/
+
+# IDEs & System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
