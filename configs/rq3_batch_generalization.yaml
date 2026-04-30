@@ -1,0 +1,22 @@
+# RQ3: Cross-Dataset Generalization
+experiment_name: "rq3_generalization"
+output_csv: "results/rq3_generalization_results.csv"
+pretrained_model_path: "temp_models/optimal_mae_b_pretrain.pt"
+
+# Datasets to evaluate
+datasets:
+  - name: "BraTS_2017"
+    path: "data/raw/brats_2017"
+  - name: "BraTS_2019"
+    path: "data/raw/brats_2019"
+  - name: "BraTS_2020"
+    path: "data/raw/brats_2020"
+
+# Grid Search Space
+batch_size: [16, 32, 64, 128, 256]
+
+# Fixed Fine-tuning Parameters
+epochs: 100
+weight_decay: 0.0005
+loss_weights: [0.1, 0.4, 0.5, 0.4]
+emb_dim: 192

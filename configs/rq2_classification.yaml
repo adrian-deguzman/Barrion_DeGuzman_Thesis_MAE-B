@@ -1,0 +1,11 @@
+# RQ2: Linear Probing on CIFAR-10
+experiment_name: "rq2_classification"
+output_csv: "results/rq2_classification_results.csv"
+pretrained_model_path: "temp_models/optimal_resnet_pretrain.pt"
+
+lp_epochs: 100
+lp_batch_size: 256
+lp_lr: 0.1
+lp_momentum: 0.9
+lp_weight_decay: 0.0
+num_classes: 10

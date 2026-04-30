@@ -10,13 +10,6 @@ The scarcity of densely annotated medical imaging data remains a critical bottle
 
 This project introduces **MAE-B**, a novel hybrid architecture that integrates the localized generative feature extraction of MAEs with the global semantic invariance of Bootstrap Your Own Latent (BYOL). Evaluated strictly on T2-weighted brain MRI scans from the BraTS benchmarks, MAE-B successfully mitigates the standard MAE's "regression to the mean" failure mode under heavy occlusion.
 
-## Key Features & Contributions
-
-* **Hybrid Representation Learning:** Integrates generative reconstruction and contrastive predictive learning into a single end-to-end differentiable architecture.
-* **Exceptional Out-of-Distribution Robustness:** Retains over 92.5% of its segmentation efficacy across unseen temporal datasets (BraTS 2017, 2019, 2020).
-* **Resource-Constrained Optimization:** Exhibits "mid-range batch efficiency," achieving peak generalization at an optimal batch size of 64, eliminating the necessity for massive compute clusters.
-* **State-of-the-Art SSL Segmentation:** Outperforms leading self-supervised baselines (MAE, CMAE, BYOL, and DINO), achieving a peak Dice Similarity Coefficient (DSC) of 0.1403 on semantic segmentation tasks.
-
 ## Technology Stack
 
 This framework was developed and evaluated using the following environment and dependencies:

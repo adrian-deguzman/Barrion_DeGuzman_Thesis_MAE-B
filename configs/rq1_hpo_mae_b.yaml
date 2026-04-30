@@ -1,0 +1,26 @@
+# RQ1: Hyperparameter Optimization for MAE-B
+experiment_name: "rq1_hpo_mae_b"
+output_csv: "results/rq1_hpo_results.csv"
+
+# Grid Search Space
+loss_weight: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+projector_depth: [2, 3]
+predictor_depth: [2, 3]
+projection_size: [128, 256]
+
+# Fixed Pre-training Parameters
+mask_ratio: 0.6
+batch_size: 32
+base_learning_rate: 0.0005
+weight_decay: 0.05
+total_epoch: 100
+m: 0.998
+
+# Architecture
+image_size: 240
+patch_size: 16
+emb_dim: 192
+encoder_layer: 12
+encoder_head: 3
+decoder_layer: 4
+decoder_head: 3
