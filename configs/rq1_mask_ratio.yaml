@@ -1,0 +1,20 @@
+# RQ1: Masking Ratio Robustness Analysis
+experiment_name: "rq1_mask_ratio"
+output_csv: "results/rq1_mask_ratio_results.csv"
+
+# Grid Search Space
+mask_ratio: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+
+# Optimal MAE-B Parameters (derived from HPO)
+loss_weight: 0.4
+projector_depth: 3
+predictor_depth: 3
+projection_size: 128
+
+# Fixed Pre-training Parameters
+batch_size: 32
+base_learning_rate: 0.0005
+weight_decay: 0.05
+total_epoch: 100
+m: 0.998
+emb_dim: 192
